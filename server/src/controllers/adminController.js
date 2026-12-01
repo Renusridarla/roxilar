@@ -92,13 +92,13 @@ async function getUsers(req, res, next) {
 
     const where = {};
     if (name.trim()) {
-      where.name = { contains: name.trim() };
+      where.name = { contains: name.trim(), mode: 'insensitive' };
     }
     if (email.trim()) {
-      where.email = { contains: email.trim() };
+      where.email = { contains: email.trim(), mode: 'insensitive' };
     }
     if (address.trim()) {
-      where.address = { contains: address.trim() };
+      where.address = { contains: address.trim(), mode: 'insensitive' };
     }
     if (role.trim() && VALID_ROLES.includes(role.trim())) {
       where.role = role.trim();
@@ -308,13 +308,13 @@ async function getStores(req, res, next) {
 
     const where = {};
     if (name.trim()) {
-      where.name = { contains: name.trim() };
+      where.name = { contains: name.trim(), mode: 'insensitive' };
     }
     if (email.trim()) {
-      where.email = { contains: email.trim() };
+      where.email = { contains: email.trim(), mode: 'insensitive' };
     }
     if (address.trim()) {
-      where.address = { contains: address.trim() };
+      where.address = { contains: address.trim(), mode: 'insensitive' };
     }
 
     const stores = await prisma.store.findMany({

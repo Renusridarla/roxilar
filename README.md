@@ -7,7 +7,7 @@ A production-ready full-stack Store Rating platform built inside a monorepo (`/s
 ## Tech Stack
 
 - **Backend:** Node.js, Express.js, JWT (`jsonwebtoken`), `bcryptjs`, `cors`, `dotenv`
-- **Database & ORM:** MySQL 8.0 + Prisma ORM (`@prisma/client`, `prisma`) with SQL migrations and relational constraints
+- **Database & ORM:** PostgreSQL + Prisma ORM (`@prisma/client`, `prisma`) with SQL migrations and relational constraints
 - **Frontend:** React.js (Vite), Tailwind CSS, React Router, Axios, Lucide Icons (`lucide-react`)
 
 ---
@@ -113,9 +113,9 @@ Invalid payloads return **HTTP 400** with field-level `errors` from the API and 
 
 ### 1. Prerequisites
 - Node.js `v18+` (tested on `v24.13.0`)
-- MySQL `8.0+` running locally (or accessible via connection string)
+- PostgreSQL database (local or cloud, e.g., Prisma Postgres / Neon / Supabase)
 
-### 2. Create the MySQL Database
+### 2. Create the PostgreSQL Database (if running locally)
 ```sql
 CREATE DATABASE store_rating_db;
 ```
@@ -125,9 +125,9 @@ Create `server/.env` from `server/.env.example`:
 ```bash
 cp server/.env.example server/.env
 ```
-Edit `server/.env` with your MySQL credentials and JWT secret:
+Edit `server/.env` with your PostgreSQL credentials and JWT secret:
 ```env
-DATABASE_URL="mysql://root:YOUR_PASSWORD@localhost:3306/store_rating_db"
+DATABASE_URL="postgresql://postgres:YOUR_PASSWORD@localhost:5432/store_rating_db"
 JWT_SECRET="your-super-secret-jwt-key"
 PORT=5000
 ```

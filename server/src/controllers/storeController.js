@@ -13,10 +13,10 @@ async function listStores(req, res, next) {
 
     const where = {};
     if (name.trim()) {
-      where.name = { contains: name.trim() };
+      where.name = { contains: name.trim(), mode: 'insensitive' };
     }
     if (address.trim()) {
-      where.address = { contains: address.trim() };
+      where.address = { contains: address.trim(), mode: 'insensitive' };
     }
 
     const stores = await prisma.store.findMany({
