@@ -1,5 +1,7 @@
 # StoreRate — Full-Stack Store Rating Web Application
 
+**Live Application:** https://roxiler-rating-app-orpin.vercel.app
+
 A production-ready full-stack Store Rating platform built inside a monorepo (`/server` and `/client`) for the **Roxiler FullStack Intern Coding Challenge**.
 
 ---
