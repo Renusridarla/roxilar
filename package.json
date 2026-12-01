@@ -1,0 +1,15 @@
+{
+  "name": "roxiler-store-rating-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-Stack Store Rating Web Application monorepo (/server and /client)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "test:server": "npm --prefix server test",
+    "prisma:migrate": "npm --prefix server run prisma:migrate",
+    "prisma:seed": "npm --prefix server run seed"
+  }
+}
