@@ -12,6 +12,7 @@ client/.env
 # Build outputs
 client/dist/
 dist/
+.vercel/
 
 # Logs & OS files
 *.log
