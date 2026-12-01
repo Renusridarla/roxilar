@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "npm --prefix server install && npm --prefix client install",
-  "buildCommand": "npx --prefix server prisma generate && npm --prefix client run build",
+  "buildCommand": "npm --prefix server run prisma:generate && npm --prefix client run build",
   "outputDirectory": "client/dist",
   "functions": {
     "api/index.js": {
